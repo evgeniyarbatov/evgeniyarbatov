@@ -1,0 +1,15 @@
+name: self-check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  upkeep:
+    uses: ./.github/workflows/upkeep.yml
+    with:
+      ref: ${{ github.head_ref || github.ref_name }}
