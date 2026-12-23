@@ -1,0 +1,25 @@
+name: upkeep
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  upkeep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: evgeniyarbatov/evgeniyarbatov
+          path: .upkeep
+      - uses: astral-sh/setup-uv@v6
+      - name: Docs match the repository
+        run: python3 .upkeep/upkeep/check_docs.py .
+      - name: No unused Python code
+        run: |
+          if git ls-files '*.py' | grep -q .; then
+            git ls-files -z '*.py' '.vulture-allow' | xargs -0 uvx vulture@2.14 --min-confidence 60
+          fi

@@ -2,34 +2,30 @@
 
 Software engineer. I write code to make sense of real-world data: maps, GPS traces, running and the night sky.
 
-## Featured
+## Try in your browser
 
-[maps](https://github.com/evgeniyarbatov/maps) - open tools joining GPS traces with OpenStreetMap  
-[night sky](https://github.com/evgeniyarbatov/night-sky) - stars, sun charts and art from the sky above my runs  
-[singapore streets](https://github.com/evgeniyarbatov/singapore-streets) - every named street in Singapore from OSM, categorised and mapped  
-[missing osm footpaths](https://github.com/evgeniyarbatov/maps/tree/main/gpx-osm-missing-paths) - cluster personal GPX traces to find footpaths missing from OSM and export them for JOSM  
-[gpx courses](https://github.com/evgeniyarbatov/maps/tree/main/gpx-courses) - merge multiple GPX files into one clean course using OSM and OSRM  
-[run reflection](https://github.com/evgeniyarbatov/run-reflection) - turn each run into a reflection enriched with weather, traffic and places  
+[Singapore streets](https://evgeniyarbatov.github.io/singapore-streets/) - every named street in Singapore, mapped and explained ([code](https://github.com/evgeniyarbatov/singapore-streets))  
+[Marathon records](https://evgeniyarbatov.github.io/marathons/) - best and latest winners in every marathon city ([code](https://github.com/evgeniyarbatov/marathons))  
+[GPX editor](https://evgeniyarbatov.github.io/gpx-editor/) - split a GPX file that is too large for your Garmin ([code](https://github.com/evgeniyarbatov/gpx-editor))  
+[Solar and lunar times](https://evgeniyarbatov.github.io/solar-lunar-times/) - next sunrise, moonrise and golden hour where you are ([code](https://github.com/evgeniyarbatov/solar-lunar-times))  
+[Saigon wildlife](https://evgeniyarbatov.github.io/saigon-wildlife/) - species recorded in Ho Chi Minh City ([code](https://github.com/evgeniyarbatov/saigon-wildlife))  
+[Weather](https://evgeniyarbatov.github.io/weather/) - what Saigon feels like right now, as one number ([code](https://github.com/evgeniyarbatov/weather))  
+[Time](https://evgeniyarbatov.github.io/time/) - a full-screen clock for setting watches ([code](https://github.com/evgeniyarbatov/time))  
 
-## Maps and GPS
+## Make your own
 
-[gpx art](https://github.com/evgeniyarbatov/gpx-art) - turn GPX traces into artworks  
-[vibe mapping](https://github.com/evgeniyarbatov/maps/tree/main/vibe-mapping) - create OSM map overlays with ollama  
-[GNSS](https://github.com/evgeniyarbatov/gnss) - map Android GNSS satellite IDs to NORAD IDs  
-[sapa wildlife](https://github.com/evgeniyarbatov/sapa-wildlife) - catalog of wildlife along VMM race course  
+[iNaturalist wildlife](https://github.com/evgeniyarbatov/inaturalist-wildlife) - fork it, add your GPX files, get a site of the species along your routes  
+[Virtual running event](https://github.com/evgeniyarbatov/virtual-running-event-template) - template for an event site along any route  
+[GPX art](https://github.com/evgeniyarbatov/gpx-art) - turn a GPS track into ink and calligraphy-style images  
 
-## Tools
+## Toolkits
 
-[vibing](https://github.com/evgeniyarbatov/vibing) - transcribe voice notes locally on macOS  
-[weather](https://evgeniyarbatov.github.io/weather) - last 48 hours of weather data for specific location  
-[time](https://github.com/evgeniyarbatov/time) - know exact time for setting analog watches and clocks  
+[maps](https://github.com/evgeniyarbatov/maps) - join GPS traces with OpenStreetMap: [merge tracks into a course](https://github.com/evgeniyarbatov/maps/tree/main/gpx-courses), [find missing footpaths](https://github.com/evgeniyarbatov/maps/tree/main/gpx-osm-missing-paths), [find a running loop](https://github.com/evgeniyarbatov/maps/tree/main/footway-loops)  
+[night-sky](https://github.com/evgeniyarbatov/night-sky) - stars, sun charts and art from the sky above my runs  
+[GNSS](https://github.com/evgeniyarbatov/gnss) - match Android satellite IDs to NORAD catalog IDs  
 
-## Play
+## Local AI
 
-[stargazing on the run](https://github.com/evgeniyarbatov/night-sky/tree/main/stargazing-on-the-run) - view night sky based on GPX files  
-[vmm stargazing](https://github.com/evgeniyarbatov/vmm-stargazing) - stargazing locations along night segments of VMM  
-[star art](https://github.com/evgeniyarbatov/night-sky/tree/main/star-art) - create artworks based on Hipparcos catalog  
-[space images](https://github.com/evgeniyarbatov/night-sky/tree/main/space-images) - inspire the next astronaut and space explorer  
-[constellations](https://github.com/evgeniyarbatov/night-sky/tree/main/constellations) - learn to find star constellations visible in the night sky  
-[solar & lunar times](https://github.com/evgeniyarbatov/solar-lunar-times) - exact daily sunrise/sunset and moonrise/moonset times  
-[sun year](https://github.com/evgeniyarbatov/night-sky/tree/main/sun-year) - year-round solar charts  
+[vibing](https://github.com/evgeniyarbatov/vibing) - speak and get clean text on your Mac clipboard  
+[run-reflection](https://github.com/evgeniyarbatov/run-reflection) - turn a run into a private journal entry  
+[creative-pipeline](https://github.com/evgeniyarbatov/creative-pipeline) - keep an artist's thinking from raw transcripts  
